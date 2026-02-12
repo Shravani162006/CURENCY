@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Currency Detection</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+        }
+        img {
+            margin-top: 20px;
+            border: 3px solid black;
+            width: 640px;
+        }
+    </style>
+</head>
+<body>
+<select onchange="changeLanguage(this.value)">
+    <option value="en-IN">English</option>
+    <option value="hi-IN">Hindi</option>
+    <option value="mr-IN">Marathi</option>
+</select>
+
+    <h1>Currency Detection System</h1>
+    <hr style="width:60%;">
+
+    <!-- 🔴 ROUTE NAME MUST MATCH app.py -->
+    <img src="{{ url_for('video_feed') }}">
+    <script src="{{ url_for('static', filename='main.js') }}"></script>
+    
+
+</body>
+</html>
